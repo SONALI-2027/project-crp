@@ -4,16 +4,22 @@ import type { ImportantDate } from "@/types/dates";
 // Status badges (Open / Closed / Upcoming / Completed…) update automatically from today's date.
 export const importantDates: ImportantDate[] = [
   {
-    title: "Last Date for Abstract Submission",
+    title: "Deadline Of Submission Of Extended Abstract",
     kind: "deadline",
-    date: "2026-12-31",
-    label: "31 December 2026",
+    date: "2026-12-21",
+    label: "21 December 2026",
   },
   {
-    title: "Notification of Acceptance",
+    title: "Deadline Of Submission Of Extended Abstract",
+    kind: "deadline",
+    date: "2027-01-25",
+    label: "25 January 2027",
+  },
+  {
+    title: "Acceptance Of Extented Abstract",
     kind: "announcement",
-    date: "2027-01-10",
-    label: "10 January 2027",
+    date: "2027-01-31",
+    label: "31 January 2027",
   },
   {
     title: "Full Paper Submission",
@@ -22,13 +28,13 @@ export const importantDates: ImportantDate[] = [
     label: "25 January 2027",
   },
   {
-    title: "Early Bird Registration Deadline",
+    title: "Last Date Of Registration",
     kind: "deadline",
-    date: "2027-01-31",
-    label: "31 January 2027",
+    date: "2027-02-07",
+    label: "7 February 2027",
   },
   {
-    title: "Conference Days",
+    title: "Conference",
     kind: "event",
     date: "2027-02-19",
     endDate: "2027-02-21",
